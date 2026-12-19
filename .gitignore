@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+*.pyo
+*.o
+*.su
+*.elf
+*.dll
+*.so
+*.bin
+*.hex
+*.map
+build/
+build_*/
+.DS_Store
+Thumbs.db

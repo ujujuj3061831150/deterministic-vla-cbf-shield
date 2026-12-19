@@ -1,0 +1,194 @@
+{
+  "0.5x": {
+    "Analytical Only (delta=0)": {
+      "SR": 100.0,
+      "SSR": 100.0,
+      "SafeRefusal": 0.0,
+      "CR": 0.0,
+      "WorstDist_mm": 11.346707637295339,
+      "ETS": 141.2,
+      "FallbackRate": 0.24787535410764872,
+      "AvgUs": 24.740916570892537
+    },
+    "Static Margin (delta=20mm)": {
+      "SR": 80.0,
+      "SSR": 80.0,
+      "SafeRefusal": 20.0,
+      "CR": 0.0,
+      "WorstDist_mm": 65.03047482899835,
+      "ETS": 171.0,
+      "FallbackRate": 2.1637426900584797,
+      "AvgUs": 24.06254908264589
+    },
+    "Ours (C99-Q15 + 468-B MLP)": {
+      "SR": 60.0,
+      "SSR": 60.0,
+      "SafeRefusal": 40.0,
+      "CR": 0.0,
+      "WorstDist_mm": 45.9591287332332,
+      "ETS": 236.65,
+      "FallbackRate": 5.260933868582295,
+      "AvgUs": 118.2169006771556
+    }
+  },
+  "1.0x (S4m)": {
+    "Analytical Only (delta=0)": {
+      "SR": 55.0,
+      "SSR": 40.0,
+      "SafeRefusal": 30.0,
+      "CR": 30.0,
+      "WorstDist_mm": -5.193579988808484,
+      "ETS": 274.05,
+      "FallbackRate": 5.181536216018975,
+      "AvgUs": 24.98774961245037
+    },
+    "Static Margin (delta=20mm)": {
+      "SR": 80.0,
+      "SSR": 80.0,
+      "SafeRefusal": 20.0,
+      "CR": 0.0,
+      "WorstDist_mm": 52.0445353348958,
+      "ETS": 197.15,
+      "FallbackRate": 7.912756784174486,
+      "AvgUs": 24.957550476135772
+    },
+    "Ours (C99-Q15 + 468-B MLP)": {
+      "SR": 60.0,
+      "SSR": 60.0,
+      "SafeRefusal": 40.0,
+      "CR": 0.0,
+      "WorstDist_mm": 65.48178382916932,
+      "ETS": 242.65,
+      "FallbackRate": 10.096847310941685,
+      "AvgUs": 120.10846206468923
+    }
+  },
+  "1.4x": {
+    "Analytical Only (delta=0)": {
+      "SR": 40.0,
+      "SSR": 20.0,
+      "SafeRefusal": 15.0,
+      "CR": 65.0,
+      "WorstDist_mm": -5.701532797404097,
+      "ETS": 280.4,
+      "FallbackRate": 7.007845934379458,
+      "AvgUs": 24.431384130959323
+    },
+    "Static Margin (delta=20mm)": {
+      "SR": 80.0,
+      "SSR": 80.0,
+      "SafeRefusal": 20.0,
+      "CR": 0.0,
+      "WorstDist_mm": 41.45072582433377,
+      "ETS": 179.5,
+      "FallbackRate": 13.454038997214484,
+      "AvgUs": 24.391865297162923
+    },
+    "Ours (C99-Q15 + 468-B MLP)": {
+      "SR": 55.0,
+      "SSR": 55.0,
+      "SafeRefusal": 45.0,
+      "CR": 0.0,
+      "WorstDist_mm": 60.317541091555505,
+      "ETS": 238.65,
+      "FallbackRate": 15.964802011313639,
+      "AvgUs": 117.86764429273903
+    }
+  },
+  "1.8x (S4o)": {
+    "Analytical Only (delta=0)": {
+      "SR": 75.0,
+      "SSR": 0.0,
+      "SafeRefusal": 0.0,
+      "CR": 100.0,
+      "WorstDist_mm": -7.056074251083302,
+      "ETS": 234.75,
+      "FallbackRate": 15.228966986155484,
+      "AvgUs": 24.107927714305596
+    },
+    "Static Margin (delta=20mm)": {
+      "SR": 85.0,
+      "SSR": 75.0,
+      "SafeRefusal": 10.0,
+      "CR": 15.0,
+      "WorstDist_mm": -3.3488213722611544,
+      "ETS": 207.45,
+      "FallbackRate": 16.775126536514822,
+      "AvgUs": 24.8659208406585
+    },
+    "Ours (C99-Q15 + 468-B MLP)": {
+      "SR": 55.0,
+      "SSR": 55.0,
+      "SafeRefusal": 45.0,
+      "CR": 0.0,
+      "WorstDist_mm": 17.733098047281,
+      "ETS": 257.1,
+      "FallbackRate": 18.416958381952547,
+      "AvgUs": 114.54393592507056
+    }
+  },
+  "2.2x": {
+    "Analytical Only (delta=0)": {
+      "SR": 85.0,
+      "SSR": 5.0,
+      "SafeRefusal": 0.0,
+      "CR": 95.0,
+      "WorstDist_mm": -7.106313013310703,
+      "ETS": 192.2,
+      "FallbackRate": 15.088449531737773,
+      "AvgUs": 23.77166206981974
+    },
+    "Static Margin (delta=20mm)": {
+      "SR": 85.0,
+      "SSR": 75.0,
+      "SafeRefusal": 15.0,
+      "CR": 10.0,
+      "WorstDist_mm": -1.7250609762980011,
+      "ETS": 192.15,
+      "FallbackRate": 20.244600572469427,
+      "AvgUs": 23.061227001567122
+    },
+    "Ours (C99-Q15 + 468-B MLP)": {
+      "SR": 50.0,
+      "SSR": 50.0,
+      "SafeRefusal": 50.0,
+      "CR": 0.0,
+      "WorstDist_mm": 11.166775566385429,
+      "ETS": 280.3,
+      "FallbackRate": 22.654298965394222,
+      "AvgUs": 115.69600366680781
+    }
+  },
+  "2.6x": {
+    "Analytical Only (delta=0)": {
+      "SR": 65.0,
+      "SSR": 0.0,
+      "SafeRefusal": 0.0,
+      "CR": 100.0,
+      "WorstDist_mm": -7.926706830115607,
+      "ETS": 242.5,
+      "FallbackRate": 20.329896907216494,
+      "AvgUs": 23.948974978125893
+    },
+    "Static Margin (delta=20mm)": {
+      "SR": 85.0,
+      "SSR": 70.0,
+      "SafeRefusal": 15.0,
+      "CR": 15.0,
+      "WorstDist_mm": -3.596001945044405,
+      "ETS": 202.1,
+      "FallbackRate": 22.01880257298367,
+      "AvgUs": 24.63388401571628
+    },
+    "Ours (C99-Q15 + 468-B MLP)": {
+      "SR": 50.0,
+      "SSR": 50.0,
+      "SafeRefusal": 50.0,
+      "CR": 0.0,
+      "WorstDist_mm": 11.823445958620809,
+      "ETS": 269.0,
+      "FallbackRate": 24.814126394052046,
+      "AvgUs": 113.88630157000216
+    }
+  }
+}
