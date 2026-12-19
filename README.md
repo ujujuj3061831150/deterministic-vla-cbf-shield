@@ -35,7 +35,7 @@ Official code, bare-metal C99 firmware, hardware-in-the-loop (HIL) runner, and a
 
 - **Phase 1 (8 scenarios, `N = 160` episodes/method):** `C99-Q15 + 468-B INT8 MLP` records `0.0%` collisions and `63.1%` safe success (vs. `62.5%` for iso-safety OSQP); `C99-FP32` cuts fallbacks by `6.7×` at the identical `0.10-mm` threshold (`7.1×` in Q15 at 1-LSB pass tolerance).
 - **Four-Core Silicon HIL (`1,280` episodes):** On RP2350 (Cortex-M33 & FPU-less Hazard3), CH32V307, and ESP32-S3, every Q15 build meets the `1-ms` kernel budget in `1.94–2.09 KB` core RAM, achieves `cross-core 0-LSB` bit-exactness across `38,842` replayed frames (`271,894` Q3.12 channels + `38,842` flags), and delivers an `8.00×` maximum pure-core speedup over soft-FP32 on Hazard3.
-- **Phase 2 (Cloud OpenVLA-7B + Physical CH32V307):** Across `24` LIBERO-Spatial Task 0 episodes (`118.57 µs` mean MCU kernel vs. `1,386.6 ms` cloud RTT), the shield preserves `66.7%` nominal success with zero observed collisions across all `12` shielded runs (`9/9` high-risk runs via safe refusal).
+- **Phase 2 (Cloud OpenVLA-7B + Physical CH32V307):** Across `24` LIBERO-Spatial Task 0 episodes (`118.57 µs` mean MCU kernel vs. `1,386.6 ms` cloud RTT), the shield preserves `66.7%` nominal success with zero detected proxy collisions across all `12` shielded runs (`9/9` high-risk runs via safe refusal; clearance checked at 50-ms action boundaries via a capped-radius geometry proxy).
 
 ## Quick Start
 
