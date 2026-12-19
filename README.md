@@ -2,7 +2,7 @@
 
 Official code, bare-metal C99 firmware, hardware-in-the-loop (HIL) runner, and archived evaluation reports accompanying our *IEEE Internet of Things Journal* submission:
 
-> **Deterministic Bare-Metal Safety Shielding for Cloud-Assisted Vision-Language-Action Manipulation via Fixed-Point Control Barrier Functions**  
+> **Deterministic Bare-Metal Safety Shielding for Cloud-Assisted Vision-Language-Action Manipulation**  
 > Hongjie Chen and Fang Duan, Huaqiao University
 
 ## Repository Structure
